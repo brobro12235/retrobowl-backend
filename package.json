@@ -1,0 +1,13 @@
+{
+  "name": "retrobowl-backend",
+  "version": "1.0.0",
+  "description": "Retro Bowl cloud save backend",
+  "main": "api/saves.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
